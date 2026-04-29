@@ -1,0 +1,268 @@
+MU Main.exe GUI Analyzer PRO v1.0.0
+====================================================================================================
+Fecha: 2026-04-28 23:57:12
+Archivo: D:\Juegos\CZMU\main.exe
+
+RIESGO ESTIMADO: ALTO / 95/100
+- Alertas dinámicas: 35
+- Conexiones de red vistas: 4
+- Cambios en archivos sensibles: 31
+
+HASHES
+----------------------------------------------------------------------------------------------------
+
+FIRMA DIGITAL
+----------------------------------------------------------------------------------------------------
+
+PE / SECCIONES
+----------------------------------------------------------------------------------------------------
+machine: None
+sections_count: None
+timestamp: None
+entry_point: None
+image_base: None
+subsystem: None
+packed_hint: None
+
+IMPORTS SOSPECHOSOS
+----------------------------------------------------------------------------------------------------
+
+STRINGS SOSPECHOSAS
+----------------------------------------------------------------------------------------------------
+
+ANÁLISIS DINÁMICO
+----------------------------------------------------------------------------------------------------
+Inicio: 2026-04-28 23:53:45
+Fin: 2026-04-28 23:57:09
+PID raíz: 9836
+
+PROCESOS HIJOS
+
+DLLS CARGADAS
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\glu32.dll', 'name': 'glu32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\opengl32.dll', 'name': 'opengl32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\winmm.dll', 'name': 'winmm.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\combase.dll', 'name': 'combase.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\user32.dll', 'name': 'user32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\gdi32full.dll', 'name': 'gdi32full.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\msvcrt.dll', 'name': 'msvcrt.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\win32u.dll', 'name': 'win32u.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\shell32.dll', 'name': 'shell32.dll', 'suspicious_name': True, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\WinTypes.dll', 'name': 'WinTypes.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\KernelBase.dll', 'name': 'KernelBase.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\ucrtbase.dll', 'name': 'ucrtbase.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\ws2_32.dll', 'name': 'ws2_32.dll', 'suspicious_name': True, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\rpcrt4.dll', 'name': 'rpcrt4.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\advapi32.dll', 'name': 'advapi32.dll', 'suspicious_name': True, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\kernel32.dll', 'name': 'kernel32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\imm32.dll', 'name': 'imm32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\msvcp_win.dll', 'name': 'msvcp_win.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\ole32.dll', 'name': 'ole32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\sechost.dll', 'name': 'sechost.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\gdi32.dll', 'name': 'gdi32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\wow64cpu.dll', 'name': 'wow64cpu.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\ntdll.dll', 'name': 'ntdll.dll', 'suspicious_name': True, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\wow64con.dll', 'name': 'wow64con.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\wow64base.dll', 'name': 'wow64base.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\wow64win.dll', 'name': 'wow64win.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\wow64.dll', 'name': 'wow64.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\ntdll.dll', 'name': 'ntdll.dll', 'suspicious_name': True, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'D:\\Juegos\\CZMU\\ogg.dll', 'name': 'ogg.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': True}
+{'pid': 9836, 'path': 'D:\\Juegos\\CZMU\\vorbisfile.dll', 'name': 'vorbisfile.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': True}
+{'pid': 9836, 'path': 'D:\\Juegos\\CZMU\\Xor.dll', 'name': 'Xor.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': True}
+{'pid': 9836, 'path': 'D:\\Juegos\\CZMU\\wzaudio.dll', 'name': 'wzaudio.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': True}
+{'pid': 9836, 'path': 'D:\\Juegos\\CZMU\\msvcr100.dll', 'name': 'msvcr100.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': True}
+{'pid': 9836, 'path': 'D:\\Juegos\\CZMU\\Main.dll', 'name': 'Main.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': True}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\DXCore.dll', 'name': 'DXCore.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\powrprof.dll', 'name': 'powrprof.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\umpdc.dll', 'name': 'umpdc.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'D:\\Juegos\\CZMU\\msvcp100.dll', 'name': 'msvcp100.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': True}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\midimap.dll', 'name': 'midimap.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\msacm32.dll', 'name': 'msacm32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\AudioSes.dll', 'name': 'AudioSes.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\avrt.dll', 'name': 'avrt.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\MMDevAPI.dll', 'name': 'MMDevAPI.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\vcruntime140.dll', 'name': 'vcruntime140.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\msvcp140.dll', 'name': 'msvcp140.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\RESAMPLEDMO.DLL', 'name': 'RESAMPLEDMO.DLL', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\dsound.dll', 'name': 'dsound.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\msimg32.dll', 'name': 'msimg32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\msasn1.dll', 'name': 'msasn1.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\devobj.dll', 'name': 'devobj.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\winmmbase.dll', 'name': 'winmmbase.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\ntasn1.dll', 'name': 'ntasn1.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\ncrypt.dll', 'name': 'ncrypt.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\WinSxS\\x86_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.26100.8246_none_b6a2703152415867\\GdiPlus.dll', 'name': 'GdiPlus.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\sspicli.dll', 'name': 'sspicli.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\cfgmgr32.dll', 'name': 'cfgmgr32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\profapi.dll', 'name': 'profapi.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\msdmo.dll', 'name': 'msdmo.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\WinSxS\\x86_microsoft.windows.common-controls_6595b64144ccf1df_5.82.26100.8115_none_cf9a25ee8eaab31f\\comctl32.dll', 'name': 'comctl32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\cryptbase.dll', 'name': 'cryptbase.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\rsaenh.dll', 'name': 'rsaenh.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\cryptsp.dll', 'name': 'cryptsp.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\version.dll', 'name': 'version.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\bcrypt.dll', 'name': 'bcrypt.dll', 'suspicious_name': True, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\wininet.dll', 'name': 'wininet.dll', 'suspicious_name': True, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\IPHLPAPI.DLL', 'name': 'IPHLPAPI.DLL', 'suspicious_name': True, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\wintrust.dll', 'name': 'wintrust.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\comdlg32.dll', 'name': 'comdlg32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\shlwapi.dll', 'name': 'shlwapi.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\windows.storage.dll', 'name': 'windows.storage.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\SHCore.dll', 'name': 'SHCore.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\oleaut32.dll', 'name': 'oleaut32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\bcryptprimitives.dll', 'name': 'bcryptprimitives.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\crypt32.dll', 'name': 'crypt32.dll', 'suspicious_name': True, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\TextShaping.dll', 'name': 'TextShaping.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\mswsock.dll', 'name': 'mswsock.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\uxtheme.dll', 'name': 'uxtheme.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\msctf.dll', 'name': 'msctf.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\winnlsres.dll', 'name': 'winnlsres.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\DriverStore\\FileRepository\\nvaci.inf_amd64_297c8ee984bcbca1\\nvgpucomp32.dll', 'name': 'nvgpucomp32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\DriverStore\\FileRepository\\nvaci.inf_amd64_297c8ee984bcbca1\\nvoglv32.dll', 'name': 'nvoglv32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\directxdatabasehelper.dll', 'name': 'directxdatabasehelper.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\InputHost.dll', 'name': 'InputHost.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\dinput.dll', 'name': 'dinput.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\webio.dll', 'name': 'webio.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\tbs.dll', 'name': 'tbs.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\drvstore.dll', 'name': 'drvstore.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\PCPKsp.dll', 'name': 'PCPKsp.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\Windows.StateRepositoryCore.dll', 'name': 'Windows.StateRepositoryCore.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\CoreMessaging.dll', 'name': 'CoreMessaging.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\WindowsCodecs.dll', 'name': 'WindowsCodecs.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\cryptnet.dll', 'name': 'cryptnet.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\dpapi.dll', 'name': 'dpapi.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\ntmarta.dll', 'name': 'ntmarta.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\wldp.dll', 'name': 'wldp.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\winnsi.dll', 'name': 'winnsi.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\rasadhlp.dll', 'name': 'rasadhlp.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\gpapi.dll', 'name': 'gpapi.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\dhcpcsvc.dll', 'name': 'dhcpcsvc.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\dhcpcsvc6.dll', 'name': 'dhcpcsvc6.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\wtsapi32.dll', 'name': 'wtsapi32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\winhttp.dll', 'name': 'winhttp.dll', 'suspicious_name': True, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\dnsapi.dll', 'name': 'dnsapi.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\kernel.appcore.dll', 'name': 'kernel.appcore.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\FWPUCLNT.DLL', 'name': 'FWPUCLNT.DLL', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\imagehlp.dll', 'name': 'imagehlp.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\nsi.dll', 'name': 'nsi.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\clbcatq.dll', 'name': 'clbcatq.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\setupapi.dll', 'name': 'setupapi.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\oleaccrc.dll', 'name': 'oleaccrc.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_eb1c0bb4c867d89a\\igc32.dll', 'name': 'igc32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\DriverStore\\FileRepository\\nvaci.inf_amd64_297c8ee984bcbca1\\nvwgf2um.dll', 'name': 'nvwgf2um.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_eb1c0bb4c867d89a\\igdgmm32.dll', 'name': 'igdgmm32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_eb1c0bb4c867d89a\\igd10um32gen11.dll', 'name': 'igd10um32gen11.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_eb1c0bb4c867d89a\\igd10iumd32.dll', 'name': 'igd10iumd32.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\nvapi.dll', 'name': 'nvapi.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\DriverStore\\FileRepository\\nvaci.inf_amd64_297c8ee984bcbca1\\nvppe.dll', 'name': 'nvppe.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\Windows.UI.dll', 'name': 'Windows.UI.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\DriverStore\\FileRepository\\nvaci.inf_amd64_297c8ee984bcbca1\\NvMemMapStorage.dll', 'name': 'NvMemMapStorage.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\nvspcap.dll', 'name': 'nvspcap.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\System32\\DriverStore\\FileRepository\\nvaci.inf_amd64_297c8ee984bcbca1\\nvldumd.dll', 'name': 'nvldumd.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\ResourcePolicyClient.dll', 'name': 'ResourcePolicyClient.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\CoreUIComponents.dll', 'name': 'CoreUIComponents.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\dxgi.dll', 'name': 'dxgi.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\d3d11.dll', 'name': 'd3d11.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\dwmapi.dll', 'name': 'dwmapi.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\apphelp.dll', 'name': 'apphelp.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\oleacc.dll', 'name': 'oleacc.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\TextInputFramework.dll', 'name': 'TextInputFramework.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\winsta.dll', 'name': 'winsta.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\dcomp.dll', 'name': 'dcomp.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\Microsoft.Internal.WarpPal.dll', 'name': 'Microsoft.Internal.WarpPal.dll', 'suspicious_name': False, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+{'pid': 9836, 'path': 'C:\\Windows\\SysWOW64\\psapi.dll', 'name': 'psapi.dll', 'suspicious_name': True, 'from_temp_or_appdata': False, 'from_exe_folder': False}
+
+CONEXIONES
+{'pid': 9836, 'local': '192.168.0.17:60251', 'remote': '158.69.186.201:55667', 'status': 'ESTABLISHED', 'family': '2', 'type': '1', 'time': '2026-04-28 23:53:52'}
+{'pid': 9836, 'local': '2800:150:150:13cc:d164:7eed:e752:e0ff:60252', 'remote': '2600:14e1:c:6d:::80', 'status': 'ESTABLISHED', 'family': '23', 'type': '1', 'time': '2026-04-28 23:53:58'}
+{'pid': 9836, 'local': '192.168.0.17:60254', 'remote': '158.69.186.201:44405', 'status': 'ESTABLISHED', 'family': '2', 'type': '1', 'time': '2026-04-28 23:54:32'}
+{'pid': 9836, 'local': '192.168.0.17:60255', 'remote': '158.69.186.201:55901', 'status': 'ESTABLISHED', 'family': '2', 'type': '1', 'time': '2026-04-28 23:54:38'}
+
+CAMBIOS DE ARCHIVOS
+CREATED
+{'size': 4096, 'mtime': 1777434894.056, 'mtime_text': '2026-04-28 23:54:54', 'ext': '.nvph', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\NVIDIA\\DXCache\\3c50a998733b32be.nvph', 'is_executable_type': False}
+MODIFIED
+{'size': 6755854, 'mtime': 1777434932.6839652, 'mtime_text': '2026-04-28 23:55:32', 'ext': '.log', 'path': 'C:\\ProgramData\\Microsoft\\EdgeUpdate\\Log\\MicrosoftEdgeUpdate.log', 'old_size': 6750626, 'old_mtime_text': '2026-04-28 23:34:05', 'is_executable_type': False}
+{'size': 2117664, 'mtime': 1777434865.213051, 'mtime_text': '2026-04-28 23:54:25', 'ext': '.bin64', 'path': 'C:\\ProgramData\\Microsoft\\Windows Defender\\Scans\\DefenderEcsCache.bin64', 'old_size': 2117664, 'old_mtime_text': '2026-04-28 22:38:10', 'is_executable_type': False}
+{'size': 2323712, 'mtime': 1777434864.8445706, 'mtime_text': '2026-04-28 23:54:24', 'ext': '.db-wal', 'path': 'C:\\ProgramData\\Microsoft\\Windows Defender\\Scans\\mpenginedb.db-wal', 'old_size': 2290752, 'old_mtime_text': '2026-04-28 23:52:56', 'is_executable_type': False}
+{'size': 14831616, 'mtime': 1777434879.8039846, 'mtime_text': '2026-04-28 23:54:39', 'ext': '.bin', 'path': 'C:\\ProgramData\\Microsoft\\Windows Defender\\Support\\MpWppTracing-20260424-012511-00000003-fffffffeffffffff.bin', 'old_size': 14778368, 'old_mtime_text': '2026-04-28 23:53:36', 'is_executable_type': False}
+{'size': 1048576, 'mtime': 1777434880.557168, 'mtime_text': '2026-04-28 23:54:40', 'ext': '.etl', 'path': 'C:\\ProgramData\\Microsoft\\Windows\\wfp\\wfpdiag.etl', 'old_size': 1048576, 'old_mtime_text': '2026-04-28 23:53:44', 'is_executable_type': False}
+{'size': 160018, 'mtime': 1777434903.8938856, 'mtime_text': '2026-04-28 23:55:03', 'ext': '', 'path': 'C:\\ProgramData\\NVIDIA Corporation\\Drs\\nvAppTimestamps', 'old_size': 160018, 'old_mtime_text': '2026-04-28 23:53:36', 'is_executable_type': False}
+{'size': 4680345, 'mtime': 1777435026.1988175, 'mtime_text': '2026-04-28 23:57:06', 'ext': '.log', 'path': 'C:\\ProgramData\\NVIDIA Corporation\\ShadowPlay\\CaptureCore.log', 'old_size': 4663520, 'old_mtime_text': '2026-04-28 23:51:02', 'is_executable_type': False}
+{'size': 983040, 'mtime': 1777434881.241814, 'mtime_text': '2026-04-28 23:54:41', 'ext': '.etl', 'path': 'C:\\ProgramData\\USOShared\\Logs\\System\\UpdateSessionOrchestration.baa19993-21b1-450a-b498-8c800ad13a83.10.etl', 'old_size': 917504, 'old_mtime_text': '2026-04-28 23:46:34', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7481842, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_1280.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7481842, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_16.db', 'old_size': 1048576, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7481842, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_1920.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7481842, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_256.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7520533, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_2560.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 1048576, 'mtime': 1777434838.7481842, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_32.db', 'old_size': 1048576, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7481842, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_48.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7481842, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_768.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7481842, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_96.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7541685, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_custom_stream.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7541685, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_exif.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 7416, 'mtime': 1777434838.7461762, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_idx.db', 'old_size': 7416, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7520533, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_sr.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7520533, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_wide.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 24, 'mtime': 1777434838.7541685, 'mtime_text': '2026-04-28 23:53:58', 'ext': '.db', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_wide_alternate.db', 'old_size': 24, 'old_mtime_text': '2026-04-28 23:53:41', 'is_executable_type': False}
+{'size': 524288, 'mtime': 1777434902.6242828, 'mtime_text': '2026-04-28 23:55:02', 'ext': '.log', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\WebCache\\V01.log', 'old_size': 524288, 'old_mtime_text': '2026-04-28 23:52:51', 'is_executable_type': False}
+{'size': 16384, 'mtime': 1777434902.6380198, 'mtime_text': '2026-04-28 23:55:02', 'ext': '.jfm', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\Microsoft\\Windows\\WebCache\\WebCacheV01.jfm', 'old_size': 16384, 'old_mtime_text': '2026-04-28 23:52:28', 'is_executable_type': False}
+{'size': 118350, 'mtime': 1777435026.1988175, 'mtime_text': '2026-04-28 23:57:06', 'ext': '.log', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\NVIDIA Corporation\\NVIDIA Overlay\\CxNative_NVIDIA Overlay.log', 'old_size': 112548, 'old_mtime_text': '2026-04-28 23:53:40', 'is_executable_type': False}
+{'size': 43791, 'mtime': 1777435026.2049797, 'mtime_text': '2026-04-28 23:57:06', 'ext': '.log', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\NVIDIA Corporation\\NVIDIA Overlay\\console.log', 'old_size': 36320, 'old_mtime_text': '2026-04-28 23:50:06', 'is_executable_type': False}
+{'size': 5908, 'mtime': 1777434886.0362065, 'mtime_text': '2026-04-28 23:54:46', 'ext': '.log', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\NVIDIA Corporation\\NVIDIA Overlay\\debug.log', 'old_size': 5330, 'old_mtime_text': '2026-04-28 22:56:56', 'is_executable_type': False}
+{'size': 189295, 'mtime': 1777434993.1738565, 'mtime_text': '2026-04-28 23:56:33', 'ext': '.log', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\NVIDIA Corporation\\NVIDIA app\\CxNative_LocalUser.log', 'old_size': 188494, 'old_mtime_text': '2026-04-28 23:53:33', 'is_executable_type': False}
+{'size': 810312, 'mtime': 1777435014.6339293, 'mtime_text': '2026-04-28 23:56:54', 'ext': '.log', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\NVIDIA Corporation\\NVIDIA app\\NvBackend\\backend.log', 'old_size': 803183, 'old_mtime_text': '2026-04-28 23:52:53', 'is_executable_type': False}
+DELETED
+
+EVENTOS
+----------------------------------------------------------------------------------------------------
+[2026-04-28 23:53:45] [WARN] MONITOR_START: Se inició el monitor dinámico. El EXE será ejecutado.
+[2026-04-28 23:53:49] [WARN] PROCESS_STARTED: Main.exe ejecutado con PID 9836
+[2026-04-28 23:53:49] [WARN] SENSITIVE_DLL: DLL sensible cargada: shell32.dll
+[2026-04-28 23:53:49] [WARN] SENSITIVE_DLL: DLL sensible cargada: ws2_32.dll
+[2026-04-28 23:53:49] [WARN] SENSITIVE_DLL: DLL sensible cargada: advapi32.dll
+[2026-04-28 23:53:49] [WARN] SENSITIVE_DLL: DLL sensible cargada: ntdll.dll
+[2026-04-28 23:53:49] [WARN] SENSITIVE_DLL: DLL sensible cargada: ntdll.dll
+[2026-04-28 23:53:50] [WARN] SENSITIVE_DLL: DLL sensible cargada: bcrypt.dll
+[2026-04-28 23:53:50] [WARN] SENSITIVE_DLL: DLL sensible cargada: wininet.dll
+[2026-04-28 23:53:50] [WARN] SENSITIVE_DLL: DLL sensible cargada: IPHLPAPI.DLL
+[2026-04-28 23:53:50] [WARN] SENSITIVE_DLL: DLL sensible cargada: crypt32.dll
+[2026-04-28 23:53:52] [WARN] NETWORK_CONNECTION: Conexión remota: PID 9836 -> 158.69.186.201:55667
+[2026-04-28 23:53:58] [WARN] SENSITIVE_DLL: DLL sensible cargada: winhttp.dll
+[2026-04-28 23:53:58] [WARN] NETWORK_CONNECTION: Conexión remota: PID 9836 -> 2600:14e1:c:6d:::80
+[2026-04-28 23:54:32] [WARN] SENSITIVE_DLL: DLL sensible cargada: psapi.dll
+[2026-04-28 23:54:32] [WARN] NETWORK_CONNECTION: Conexión remota: PID 9836 -> 158.69.186.201:44405
+[2026-04-28 23:54:38] [WARN] NETWORK_CONNECTION: Conexión remota: PID 9836 -> 158.69.186.201:55901
+[2026-04-28 23:57:09] [WARN] FILE_CREADO: Archivo creado en zona sensible: C:\Users\Azzlaer\AppData\Local\NVIDIA\DXCache\3c50a998733b32be.nvph
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\ProgramData\Microsoft\EdgeUpdate\Log\MicrosoftEdgeUpdate.log
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\ProgramData\Microsoft\Windows Defender\Scans\DefenderEcsCache.bin64
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\ProgramData\Microsoft\Windows Defender\Scans\mpenginedb.db-wal
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\ProgramData\Microsoft\Windows Defender\Support\MpWppTracing-20260424-012511-00000003-fffffffeffffffff.bin
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\ProgramData\Microsoft\Windows\wfp\wfpdiag.etl
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\ProgramData\NVIDIA Corporation\Drs\nvAppTimestamps
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\ProgramData\NVIDIA Corporation\ShadowPlay\CaptureCore.log
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\ProgramData\USOShared\Logs\System\UpdateSessionOrchestration.baa19993-21b1-450a-b498-8c800ad13a83.10.etl
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_1280.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_16.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_1920.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_256.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_2560.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_32.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_48.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_768.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_96.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_custom_stream.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_exif.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_idx.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_sr.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_wide.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\Explorer\iconcache_wide_alternate.db
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\WebCache\V01.log
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\Microsoft\Windows\WebCache\WebCacheV01.jfm
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\NVIDIA Corporation\NVIDIA Overlay\CxNative_NVIDIA Overlay.log
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\NVIDIA Corporation\NVIDIA Overlay\console.log
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\NVIDIA Corporation\NVIDIA Overlay\debug.log
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\NVIDIA Corporation\NVIDIA app\CxNative_LocalUser.log
+[2026-04-28 23:57:09] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\NVIDIA Corporation\NVIDIA app\NvBackend\backend.log
+[2026-04-28 23:57:09] [OK] MONITOR_STOP: Monitor dinámico detenido
