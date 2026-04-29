@@ -1,0 +1,100 @@
+MU Main.exe GUI Analyzer PRO v1.0.0
+====================================================================================================
+Fecha: 2026-04-27 22:18:32
+Archivo: D:\Juegos\Cliente Premium 97x\main.exe
+
+RIESGO ESTIMADO: ALTO / 74/100
+- Firma digital no válida o ausente: NotSigned
+- Alta entropía en secciones: posible packer/protector/ofuscación
+- Imports/API sensibles: 8
+- Strings sospechosas: 15
+- Alertas dinámicas: 1
+- Cambios en archivos sensibles: 1
+
+HASHES
+----------------------------------------------------------------------------------------------------
+MD5: 9d53f5e1332d6bf87596165986a3ecfe
+SHA1: b0dbc745db4c2e82656b3c3ae0c11a5fd680fa64
+SHA256: 5f1277d1e05e1c456e5f1ee43e3b433e07d97141560d8b1df85f0815cd6a422c
+
+FIRMA DIGITAL
+----------------------------------------------------------------------------------------------------
+Status: NotSigned
+StatusMessage: El archivo D:\Juegos\Cliente Premium 97x\main.exe no est� firmado digitalmente. No se puede ejecutar este script en el sistema actual. Para obtener m�s informaci�n acerca de la ejecuci�n de scripts y la configuraci�n de la directiva de ejecuci�n, consulta about_Execution_Policies en https:/go.microsoft.com/fwlink/?LinkID=135170
+SignerSubject: None
+SignerIssuer: None
+SignerThumbprint: None
+TimestampSubject: None
+
+PE / SECCIONES
+----------------------------------------------------------------------------------------------------
+machine: 0x14c
+sections_count: 8
+timestamp: 2005-11-28 02:16:06
+entry_point: 0x7b5a000
+image_base: 0x400000
+subsystem: 2
+packed_hint: True
+SECTION {'name': '.text', 'virtual_address': '0x1000', 'virtual_size': 2776578, 'raw_size': 0, 'entropy': 0.0, 'high_entropy': False}
+SECTION {'name': '.rdata', 'virtual_address': '0x2a7000', 'virtual_size': 56264, 'raw_size': 0, 'entropy': 0.0, 'high_entropy': False}
+SECTION {'name': '.data', 'virtual_address': '0x2b5000', 'virtual_size': 124293796, 'raw_size': 0, 'entropy': 0.0, 'high_entropy': False}
+SECTION {'name': '.vmp0', 'virtual_address': '0x793f000', 'virtual_size': 643997, 'raw_size': 0, 'entropy': 0.0, 'high_entropy': False}
+SECTION {'name': '.vmp1', 'virtual_address': '0x79dd000', 'virtual_size': 1541808, 'raw_size': 1544192, 'entropy': 7.978, 'high_entropy': True}
+SECTION {'name': '.reloc', 'virtual_address': '0x7b56000', 'virtual_size': 236, 'raw_size': 4096, 'entropy': 0.435, 'high_entropy': False}
+SECTION {'name': '.rsrc', 'virtual_address': '0x7b57000', 'virtual_size': 8778, 'raw_size': 12288, 'entropy': 3.469, 'high_entropy': False}
+SECTION {'name': '\x12\x15#ug', 'virtual_address': '0x7b5a000', 'virtual_size': 20480, 'raw_size': 20480, 'entropy': 6.038, 'high_entropy': False}
+
+IMPORTS SOSPECHOSOS
+----------------------------------------------------------------------------------------------------
+{'dll': 'KERNEL32.dll', 'function': 'VirtualAlloc', 'reason': 'API sensible usada por loaders/hooks/red/inyección'}
+{'dll': 'KERNEL32.dll', 'function': 'VirtualProtect', 'reason': 'API sensible usada por loaders/hooks/red/inyección'}
+{'dll': 'USER32.dll', 'function': 'SetWindowsHookExA', 'reason': 'API sensible usada por loaders/hooks/red/inyección'}
+{'dll': 'USER32.dll', 'function': 'GetAsyncKeyState', 'reason': 'API sensible usada por loaders/hooks/red/inyección'}
+{'dll': 'ADVAPI32.dll', 'function': '*', 'reason': 'DLL sensible relacionada a red/sistema/procesos'}
+{'dll': 'SHELL32.dll', 'function': '*', 'reason': 'DLL sensible relacionada a red/sistema/procesos'}
+{'dll': 'WS2_32.dll', 'function': '*', 'reason': 'DLL sensible relacionada a red/sistema/procesos'}
+{'dll': 'ADVAPI32.dll', 'function': '*', 'reason': 'DLL sensible relacionada a red/sistema/procesos'}
+
+STRINGS SOSPECHOSAS
+----------------------------------------------------------------------------------------------------
+[GetAsyncKeyState] GetAsyncKeyState
+[clipboard] GetClipboardData
+[Temp] GetTempPathA
+[Temp] SystemParametersInfoA
+[Startup] GetStartupInfoA
+[VirtualAlloc] VirtualAlloc
+[VirtualProtect] VirtualProtect
+[Temp] GetTempFileNameA
+[clipboard] CloseClipboard
+[http://] Lhttp://pki-crl.symauth.com/ca_219679623e6b4fa507d638cbeba72ecb/LatestCRL.crl07
+[http://] http://pki-ocsp.symauth.com0
+[http://] ehttp://pki-crl.symauth.com/offlineca/TheInstituteofElectricalandElectronicsEngineersIncIEEERootCA.crl0
+[SetWindowsHookEx] SetWindowsHookExA
+[clipboard] OpenClipboard
+[urlmon] urlmon.dll
+
+ANÁLISIS DINÁMICO
+----------------------------------------------------------------------------------------------------
+Inicio: 2026-04-27 22:18:10
+Fin: 2026-04-27 22:18:24
+PID raíz: None
+
+PROCESOS HIJOS
+
+DLLS CARGADAS
+
+CONEXIONES
+
+CAMBIOS DE ARCHIVOS
+CREATED
+MODIFIED
+{'size': 80485, 'mtime': 1777342696.3136752, 'mtime_text': '2026-04-27 22:18:16', 'ext': '.log', 'path': 'C:\\Users\\Azzlaer\\AppData\\Local\\NVIDIA Corporation\\NVIDIA Overlay\\CxNative_NVIDIA Overlay.log', 'old_size': 80158, 'old_mtime_text': '2026-04-27 22:17:16', 'is_executable_type': False}
+DELETED
+
+EVENTOS
+----------------------------------------------------------------------------------------------------
+[2026-04-27 22:17:04] [OK] STATIC_ANALYSIS: Análisis estático completado
+[2026-04-27 22:18:10] [WARN] MONITOR_START: Se inició el monitor dinámico. El EXE será ejecutado.
+[2026-04-27 22:18:21] [ERROR] MONITOR_ERROR: [WinError 740] La operación solicitada requiere elevación
+[2026-04-27 22:18:24] [WARN] FILE_MODIFICADO: Archivo modificado en zona sensible: C:\Users\Azzlaer\AppData\Local\NVIDIA Corporation\NVIDIA Overlay\CxNative_NVIDIA Overlay.log
+[2026-04-27 22:18:24] [OK] MONITOR_STOP: Monitor dinámico detenido
